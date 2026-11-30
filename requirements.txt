@@ -1,4 +1,2 @@
-scikit-learn
-gradio
-pandas
-joblib
+gradio>=6,<7
+groq>=0.30,<2
